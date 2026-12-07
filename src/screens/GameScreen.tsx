@@ -10,7 +10,7 @@ const CELLS = 16;
 
 function flashMs(d: Difficulty): number {
   const name = String(d).toLowerCase();
-  if (name.includes('imp')) return 180;
+  if (name.includes('imp')) return 50;
   if (name.includes('hard')) return 300;
   if (name.includes('easy')) return 700;
   return 480;
